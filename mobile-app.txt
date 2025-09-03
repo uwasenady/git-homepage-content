@@ -1,0 +1,10 @@
+Mobile App Section
+Headline: "Take Pasis With You Anywhere"
+Subheadline: "Download our mobile app for even faster transfers"
+
+Features:
+- Send money in few minutes
+- Biometric login
+- Real-time tracking
+- Repeat transfers with one tap
+- 24/7 support chat

@@ -1,0 +1,4 @@
+Exchange Rates Section
+Headline: "Live Exchange Rates"
+Subheadline: "Get the best rates updated every minute"
+

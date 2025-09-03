@@ -1,0 +1,13 @@
+Key Benefits Section
+1. Lightning Fast Transfers
+   - Icon: lightning-bolt.png
+   - Description: Send money in minutes, not days.
+2. Transparent Low Fees
+   - Icon: low-fees.png
+   - Description: No hidden charges.
+3. Bank-Level Security
+   - Icon: security-shield.png
+   - Description: 256-bit SSL encryption and fraud prevention.
+4. Global Network
+   - Icon: global-network.png
+   - Description: Send to 56+ countries.

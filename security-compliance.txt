@@ -1,0 +1,6 @@
+Security & Compliance Section
+- 256-bit SSL encryption
+- Two-factor authentication
+- Advanced fraud monitoring
+- PCI DSS compliant
+- Licensed & regulated

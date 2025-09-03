@@ -1,0 +1,20 @@
+Services Section
+1. Direct to Bank Account
+ - This refers to a money transfer method where funds are sent straight into the recipient’s bank account. 
+ - Instead of collecting cash physically, the recipient simply receives the money directly in their bank balance
+2. Money Tranfering
+   -Icon: cash-pickup.png
+   -Money transfer refers tothe process of sending or moving funds,from one person 
+   -account, or organization to another, either domestically or internationally.
+   -It can be carried out through various channels such as banks, mobile money platforms,
+   -online services, or money transfer agents.This process ensures that individuals, 
+   -businesses, and institutions can exchange value across different locations quickly, securely, and conveniently.
+   -Modern money transfer systems emphasize speed, transparency, and affordability,
+   -enabling families to support loved ones, companies to conduct business transactions,
+   - and communities to stay connected financially regardless of distance."
+3. Mobile Wallet Transfer
+   -A mobile wallet transfer is a method of sending money directly to a recipient’s mobile money account or digital wallet. 
+   -Instead of going through a bank,
+   -the funds are delivered to an app-based account that the recipient can access on their smartphone
+
+

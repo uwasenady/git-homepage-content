@@ -1,0 +1,5 @@
+How It Works Section
+Step 1: Create Account (step-1-register.png)
+Step 2: Enter Details (step-2-send.png)
+Step 3: Money Delivered (step-3-delivered.png)
+Illustration: how-it-works-process.png

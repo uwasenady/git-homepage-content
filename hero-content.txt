@@ -1,0 +1,7 @@
+🏠 Hero Section
+Main Headline: "Send with Trust ,Build with Africa"
+Sub-headline: "Fast, secure, and affordable money transfers to over 56 countries. Your family gets more, you pay less."
+Primary CTA Button: "Send Money Now"
+Secondary CTA Button: "Track Your Transfer"
+Hero Image: hero-money-transfer.png
+Alt text: "People sending money globally with Pasis"

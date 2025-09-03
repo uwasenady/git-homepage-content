@@ -1,0 +1,5 @@
+Call-to-Action Section
+Headline: "Ready to Send Money Worldwide?"
+Subheadline: "Join millions who trust Pasis for their international money transfers"
+Primary CTA: "Start Your Transfer"
+Secondary CTA: "Create Free Account"
